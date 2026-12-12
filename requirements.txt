@@ -1,5 +1,13 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> 5c7b714eabf858220481e454a52c1c5c78f90eab
 streamlit==1.68.0
 pandas==2.2.3
 numpy==2.4.6
 scikit-learn==1.6.1
 joblib==1.6.0
+<<<<<<< HEAD
+=======
+matplotlib
+>>>>>>> 5c7b714eabf858220481e454a52c1c5c78f90eab
