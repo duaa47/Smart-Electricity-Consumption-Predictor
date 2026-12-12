@@ -430,13 +430,12 @@ if uploaded_file is not None:
 
     tariff = st.number_input(
         "Enter your electricity tariff (PKR per kWh)",
->>>>>>> 5c7b714eabf858220481e454a52c1c5c78f90eab
         min_value=0.0,
         value=50.0,
         step=1.0
     )
 
-<<<<<<< HEAD
+
 # ---------------- SELECTED FORECAST ROUTER ----------------
 def generate_forecast(history_values, last_date, method):
     if method == "Weekday Gradient Boosting":
