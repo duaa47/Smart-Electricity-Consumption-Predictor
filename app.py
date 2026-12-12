@@ -272,10 +272,12 @@ with st.sidebar:
         '<div class="sidebar-description">Machine Learning Project</div>',
         unsafe_allow_html=True
     )
-    st.markdown("---")
-    tariff = st.number_input(
+        tariff = st.number_input(
         "Electricity tariff (PKR/kWh)",
-=======
+        min_value=0.0,
+        value=50.0,
+        step=1.0
+    )
 st.set_page_config(
     page_title="Smart Electricity Predictor",
     page_icon="⚡",
