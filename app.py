@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-=======
-
->>>>>>> 5c7b714eabf858220481e454a52c1c5c78f90eab
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -9,7 +5,6 @@ import joblib
 import os
 import matplotlib.pyplot as plt
 
-<<<<<<< HEAD
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
     page_title="Smart Electricity Dashboard",
@@ -812,13 +807,4 @@ st.markdown("""
     Gradient Boosting & Random Forest Regression | Machine Learning Project
 </div>
 """, unsafe_allow_html=True)
-=======
-    weekly_bill = (
-        forecast_df["Predicted_Consumption_kWh"].sum() * tariff
-    )
-
-    st.metric(
-        "Estimated 7-Day Electricity Cost",
-        f"PKR {weekly_bill:,.2f}"
-    )
->>>>>>> 5c7b714eabf858220481e454a52c1c5c78f90eab
+    
